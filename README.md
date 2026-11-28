@@ -3,7 +3,7 @@
 Sistema web para controle de estoque de almoxarifados, desenvolvido como Projeto
 Final da disciplina **C216 — Sistemas Distribuídos**.
 
-> **Vídeo demonstrativo:** _(link a ser inserido)_
+> **Vídeo demonstrativo:** https://youtu.be/m1gvIAkwRNY
 
 ## Tema e objetivo
 
